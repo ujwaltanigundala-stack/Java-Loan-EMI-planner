@@ -1,0 +1,5 @@
+Bank,AccountNo,Name,LoanType,Principal,Rate,Months,MonthsPaid
+SBI,1234567,raj,Home Loan,100000.0,8.5,12,1
+AXIS,123456,hari,Home Loan,10000.0,5.0,12,5
+AXIS,123456,hari,Home Loan,10000.0,5.0,24,5
+SBI,1987654,babu,Education Loan (With Moratorium),100000.0,5.0,24,1
